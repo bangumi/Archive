@@ -1,13 +1,13 @@
 {
-  "browser_download_url": "https://github.com/bangumi/Archive/releases/download/archive/dump-2026-12-01.210431Z.zip",
+  "browser_download_url": "https://github.com/bangumi/Archive/releases/download/archive/dump-2026-12-08.210335Z.zip",
   "content_type": "application/zip",
-  "created_at": "2026-12-01T21:04:32Z",
-  "digest": "sha256:cd6ba0de0589d6362e48ac28dca825f929911abab59e65aeb610d333ed589483",
-  "id": 819226732,
+  "created_at": "2026-12-08T21:03:35Z",
+  "digest": "sha256:14ab1b09d039aa5c5d2274c6ace8c94c4c6f51b210e76d8ae863c7a7cb5d5eb0",
+  "id": 852291715,
   "label": "",
-  "name": "dump-2026-12-01.210431Z.zip",
-  "node_id": "RA_kwDOGogJqs4w1Ghs",
-  "size": 463863796,
-  "updated_at": "2026-12-01T21:04:50Z",
-  "url": "https://api.github.com/repos/bangumi/Archive/releases/assets/819226732"
+  "name": "dump-2026-12-08.210335Z.zip",
+  "node_id": "RA_kwDOGogJqs4yzPCD",
+  "size": 472777945,
+  "updated_at": "2026-12-08T21:03:52Z",
+  "url": "https://api.github.com/repos/bangumi/Archive/releases/assets/852291715"
 }
